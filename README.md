@@ -2,7 +2,7 @@
 
 Wala Benkhalifa is an IT professional with an information technology and software-development foundation, professional experience in technical and service operations, and graduate cybersecurity study at the University of the Pacific. This portfolio documents practical labs, academic projects, and developing skills for an entry-level SOC Analyst / Security Operations role.
 
-> Portfolio status: initial 2026 project inventory. Each project page distinguishes completed, partial, and research/coursework activities. Evidence will be added after sanitization.
+> Portfolio status: 2026 project inventory. Each project page distinguishes completed, partial, and research/coursework activities. Evidence is sanitized before publication.
 
 ## Focus areas
 - Security operations concepts: monitoring, indicators of compromise (IOCs), alert triage, incident classification, escalation, and response lifecycle
@@ -38,13 +38,17 @@ Explored digital-forensics concepts and Autopsy workflows, including evidence ha
 
 [Project details](projects/05-digital-forensics/README.md)
 
+### 6. Windows Endpoint Security Monitoring & Failed Login Detection — completed hands-on lab
+Configured Splunk Universal Forwarder to collect Windows Application, System, and Security logs and forward them to Splunk Cloud. Verified ingestion with a generated test event, investigated Windows logon Events 4624 and 4625, and built a six-panel monitoring dashboard with SPL searches and a 3+ failed-login threshold query. The threshold query returned no matches in the captured 24-hour window; no confirmed brute-force detection is claimed.
+
+[Project details and dashboard evidence](projects/06-windows-soc-monitoring-splunk/README.md)
+
 ## Tools and technologies
-Kali Linux · VMware · OpenVAS/Greenbone · OWASP ZAP · Bandit · Fail2ban · nftables · Python · Tkinter · Flask · Git · Autopsy
+Kali Linux · VMware · OpenVAS/Greenbone · Splunk Cloud · Splunk Universal Forwarder · Windows Event Logs · SPL · OWASP ZAP · Bandit · Fail2ban · nftables · Python · Tkinter · Flask · Git · Autopsy
 
 ## Current development priorities
-1. Add sanitized screenshots and reports to each completed project.
-2. Build a hands-on SOC lab with Windows event logs and a SIEM (for example, Splunk or Wazuh), documenting detections and triage.
-3. Publish an incident investigation write-up with timeline, evidence, severity, containment, and lessons learned.
+1. Add a scheduled detection alert and a short triage playbook to the Windows SIEM lab.
+2. Publish an incident investigation write-up with timeline, evidence, severity, containment, and lessons learned.
 
 ## Contact
 - LinkedIn: https://www.linkedin.com/in/wala-benkhalifa-5a9b9b31a
